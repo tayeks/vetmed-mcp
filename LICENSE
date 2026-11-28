@@ -1,0 +1,12 @@
+VetMed content and documentation licence
+
+The VetMed library content and the documentation in this repository are
+offered for reuse with attribution under the Creative Commons
+Attribution-NonCommercial 4.0 International licence (CC BY-NC 4.0):
+name VetMed and the shelf number when you reuse a shelf.
+
+Licence summary and full legal text:
+https://creativecommons.org/licenses/by-nc/4.0/
+
+This repository contains no server code: the VetMed MCP server is a
+hosted remote service at https://veterinarymed.io/mcp.
